@@ -1,0 +1,2 @@
+accession,header,length,starts_with_M,qc_flags,cys_count,top_aa,approx_mw_kda
+P01308,sp|P01308|INS_HUMAN Insulin OS=Homo sapiens OX=9606 GN=INS PE=1 SV=1,110,True,PASS,6,"L:20, G:12, A:10, E:8, Q:7",11.98
