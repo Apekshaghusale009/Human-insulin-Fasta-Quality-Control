@@ -1,6 +1,21 @@
-# Human-insulin-Fasta-Quality-Control
-Python FASTA quality-control notebook for human insulin (P01308): checks sequence length, start residue, amino-acid composition, anomalies, approximate molecular weight, and exports CSV  File and PNG outputs.
+# Human Insulin (P01308) FASTA Quality Control
 
-Overview: A beginner bioinformatics QC workflow in Python that fetches and parses the human insulin FASTA sequence (P01308) to validate basic sequence integrity before downstream analysis.
-Key Checks & Outputs: Verifies sequence length (110 residues), starting methionine (M), PASS status, cysteine count (6), and approximate molecular weight (noting cleavage and disulfide bonds are excluded), exporting insulin_qc.csv and insulin_aa_counts.png.
-Stack: Python, Jupyter / Google Colab, FASTA parsing, data visualization, and CSV/PNG reporting.
+## Aim
+Parse the human insulin FASTA sequence (P01308) in Python to perform basic sequence quality control, compute amino-acid composition and approximate molecular weight, and export summary reports and visualizations.
+
+## Key Checks & Results
+- Source Sequence: Human insulin (P01308_human_insulin.fasta) from UniProt
+- Sequence Length: 110 residues
+- Start Residue: Methionine (M)
+- QC Flag: PASS
+- Cysteine Count: 6 cysteines
+- Molecular Weight: Approximate estimate (excludes post-translational cleavage and disulfide bond formation)
+
+## Files Included
+- human_insulin_fasta_qc.ipynb — Google Colab notebook containing the parsing, QC checks, and plotting code
+- insulin_qc.csv — Exported CSV summary of the QC metrics
+- insulin_aa_counts.png — Bar chart visualizing amino-acid counts
+
+## Tools Used
+- Python (Google Colab / Jupyter Notebook)
+- FASTA parsing, data visualization, CSV/PNG reporting
